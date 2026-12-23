@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Confirm Close Tab",
+  "overlay": {
+    "kind": "dialog",
+    "width": 440
+  }
+}
